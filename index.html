@@ -1,45 +1,208 @@
-♥ beauty quest
-MADE JUST FOR AASHHH♫ Sound off
-♥
-✦
-✧ A LITTLE ADVENTURE FOR YOU ✧
-🎁
-💗
-✦
-✧
-Hey, Aashhh!
 
-A tiny world of silly games, pink surprises
-and a completely unreasonable number of compliments.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe4f0">
+  <title>Beauty Quest 💗 — For Aashhh</title>
 
-★★★★★   certified cutie zone   ★★★★★
-Start my little quest →
-6 levels · 6 surprises · 100% made for you
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
 
-YOUR PINK ADVENTURE
-Level 1: Balloon Pop
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-01/ 06
-Pop 10 balloons! Tap them before they float away.
-🎈 0 / 10 poppedYou've got this!
-Tiny taps. Big main-character energy.↻ Restart level
-← Back to the welcome screen
-✦　♥　✧　♥　✦
-🎈
-LEVEL COMPLETE
-You did it, Aashhh!
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="sparkle-layer"></div>
 
-OFFICIALLY AMAZING ✨
-Next surprise →
-👑
-QUEST COMPLETED
-You are the
-whole sparkle.
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-heart">♥</span> beauty quest
+    </a>
 
-Aashhh, you conquered every level. But the best part of this little game isn't the score… it's getting to remind you how wonderfully you light up the world.
+    <div class="top-right">
+      <span class="mini-pill">MADE JUST FOR AASHHH</span>
+      <button class="sound-btn" id="sound-toggle">
+        ♫ <span>Sound off</span>
+      </button>
+    </div>
+  </header>
 
-You're gorgeous, hilarious, wonderfully you — and yes, this game is absolutely biased. 💗
-Play again ↻
-P.S. The person who made this is clearly your biggest fan.
+  <main class="shell">
 
-A tiny pink universe, made with ♥ for Aashhh
+    <!-- WELCOME SCREEN -->
+    <section class="screen active" id="welcome-screen">
+
+      <div class="hero-card">
+
+        <div class="floating-deco deco-heart">♥</div>
+        <div class="floating-deco deco-star">✦</div>
+
+        <div class="eyebrow">
+          ✧ A LITTLE ADVENTURE FOR YOU ✧
+        </div>
+
+        <div class="hero-illustration">
+          <div class="cloud cloud-left"></div>
+          <div class="cloud cloud-right"></div>
+          <div class="gift">🎁</div>
+          <div class="heart-orbit">💗</div>
+          <div class="tiny-star star-a">✦</div>
+          <div class="tiny-star star-b">✧</div>
+        </div>
+
+        <h1>Hey, <em>Aashhh!</em></h1>
+
+        <p class="hero-copy">
+          A tiny world of silly games, pink surprises
+          and a completely unreasonable number of compliments.
+        </p>
+
+        <div class="name-tag">
+          ★★★★★ &nbsp; certified cutie zone &nbsp; ★★★★★
+        </div>
+
+        <button class="primary-btn" id="start-btn">
+          Start my little quest <span>→</span>
+        </button>
+
+        <p class="micro-note">
+          6 levels · 6 surprises · 100% made for you
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- GAME SCREEN -->
+    <section class="screen" id="game-screen">
+
+      <div class="game-head">
+
+        <div>
+          <div class="eyebrow left">YOUR PINK ADVENTURE</div>
+          <h2 id="level-title">Level 1: Balloon Pop</h2>
+        </div>
+
+        <div class="level-counter">
+          <span id="level-number">01</span>
+          <small>/ 06</small>
+        </div>
+
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="game-card">
+
+        <div class="game-instructions" id="instructions"></div>
+
+        <div class="stats-row">
+          <span id="stat-left"></span>
+          <span id="stat-right"></span>
+        </div>
+
+        <div class="play-area" id="play-area"></div>
+
+        <div class="game-footer">
+          <span id="game-hint"></span>
+          <button class="quiet-btn" id="restart-level">
+            ↻ Restart level
+          </button>
+        </div>
+
+      </div>
+
+      <button class="quit-link" id="home-btn">
+        ← Back to welcome screen
+      </button>
+
+    </section>
+
+
+    <!-- COMPLIMENT SCREEN -->
+    <section class="screen" id="reward-screen">
+
+      <div class="reward-card">
+
+        <div class="reward-confetti">
+          ✦　♥　✧　♥　✦
+        </div>
+
+        <div class="reward-icon" id="reward-icon">🎈</div>
+
+        <div class="eyebrow">LEVEL COMPLETE</div>
+
+        <h2 id="reward-title">You did it, Aashhh!</h2>
+
+        <p class="compliment" id="compliment"></p>
+
+        <div class="reward-stamp">
+          OFFICIALLY AMAZING ✨
+        </div>
+
+        <button class="primary-btn" id="next-btn">
+          Next surprise <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL SCREEN -->
+    <section class="screen" id="final-screen">
+
+      <div class="hero-card final-card">
+
+        <div class="final-crown">👑</div>
+
+        <div class="eyebrow">QUEST COMPLETED</div>
+
+        <h1>
+          You are the<br>
+          <em>whole sparkle.</em>
+        </h1>
+
+        <p class="hero-copy">
+          Aashhh, you conquered every level.
+          But the best part of this little game isn't the score…
+          it's getting to remind you how wonderfully you light up the world.
+        </p>
+
+        <div class="final-note">
+          You're gorgeous, hilarious, wonderfully you —
+          and yes, this game is absolutely biased. 💗
+        </div>
+
+        <button class="primary-btn" id="replay-btn">
+          Play again <span>↻</span>
+        </button>
+
+        <p class="micro-note">
+          P.S. The person who made this is clearly your biggest fan.
+        </p>
+
+      </div>
+
+    </section>
+
+    <footer class="footer">
+      A tiny pink universe, made with ♥ for Aashhh
+    </footer>
+
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
